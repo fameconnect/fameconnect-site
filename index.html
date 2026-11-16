@@ -418,6 +418,15 @@
   .trust-txt{display:flex;flex-direction:column;gap:3px;line-height:1.2}
 }
 .trust strong{font-size:14.5px;font-weight:600;color:var(--ink)}
+
+/* suivez-nous (hero) */
+.hero-social{margin-top:24px}
+.hs-label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A7A70;font-weight:600;margin-bottom:10px}
+.hs-pills{display:flex;gap:10px;flex-wrap:wrap}
+.hs-pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #E0D6CA;border-radius:999px;padding:11px 18px;background:#fff;font-size:14px;font-weight:600;color:#281D19;text-decoration:none;transition:border-color .2s,transform .2s}
+.hs-pill:hover{border-color:#6E1728;transform:translateY(-1px)}
+.hs-pill svg{width:17px;height:17px;color:#6E1728;flex:0 0 auto}
+@media(max-width:480px){.hs-pill{padding:10px 14px;font-size:13px}}
 </style>
 
 <link rel="canonical" href="https://fameconnect.fr/">
@@ -440,7 +449,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://fameconnect.fr/#organization","name":"FameConnect","url":"https://fameconnect.fr/","logo":"https://fameconnect.fr/assets/icon-512.png","description":"Application d'expériences et de rencontres entre femmes, en Provence.","sameAs":["https://www.instagram.com/fameconnect.app","https://www.tiktok.com/@fameconnect_"],"areaServed":{"@type":"Place","name":"Avignon, Provence-Alpes-Côte d'Azur, France"}},
+{"@type":"Organization","@id":"https://fameconnect.fr/#organization","name":"FameConnect","url":"https://fameconnect.fr/","logo":"https://fameconnect.fr/assets/icon-512.png","description":"Application d'expériences et de rencontres entre femmes, en Provence.","sameAs":["https://www.instagram.com/fameconnect.app","https://www.tiktok.com/@fameconnect.app"],"areaServed":{"@type":"Place","name":"Avignon, Provence-Alpes-Côte d'Azur, France"}},
 {"@type":"WebSite","@id":"https://fameconnect.fr/#website","url":"https://fameconnect.fr/","name":"FameConnect","inLanguage":"fr-FR","publisher":{"@id":"https://fameconnect.fr/#organization"}}
 ]}
 </script>
@@ -472,6 +481,19 @@
       <span class="hero-eyebrow"><span class="dot"></span>Application en cours de développement — inscriptions en avant-première</span>
       <h1>Ateliers, expériences, événements près de chez vous, réservez en quelques clics ou créez le vôtre.</h1>
       <p class="sub">Découvrez des expériences pensées par et pour les femmes.</p>
+      <div class="hero-social">
+        <span class="hs-label">Suivez-nous · @fameconnect.app</span>
+        <div class="hs-pills">
+          <a class="hs-pill" href="https://www.instagram.com/fameconnect.app" target="_blank" rel="noopener" data-social="instagram" aria-label="Instagram FameConnect">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+          <a class="hs-pill" href="https://www.tiktok.com/@fameconnect.app" target="_blank" rel="noopener" data-social="tiktok" aria-label="TikTok FameConnect">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 1.9 1.5 3.3 3.4 3.6v2.5c-1.2.1-2.4-.3-3.5-.9v5.7c0 3-2.2 5.2-5 5.2s-5-2.1-5-5 2.1-4.9 4.8-5v2.6c-1.2.1-2.1 1.1-2.1 2.3 0 1.4 1 2.4 2.3 2.4s2.4-1 2.4-2.4V3z"/></svg>
+            TikTok
+          </a>
+        </div>
+      </div>
       <div class="hero-btns">
         <a class="btn btn-rose" href="#liste">Rejoindre la liste d'attente</a>
         <a class="btn btn-ghost" href="#le-concept">Découvrir FameConnect</a>
@@ -1069,6 +1091,19 @@
     var el=document.getElementById('fc-cookie'); if(el) el.classList.add('show');
   }); }
 })();
+</script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.hs-pill').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(typeof window.gtag==='function'){
+        window.gtag('event','click_'+a.dataset.social,{event_category:'social',event_label:a.href});
+      }
+    });
+  });
+});
 </script>
 
 </body>
