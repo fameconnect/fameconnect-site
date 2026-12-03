@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-03",
+  "documents": {
+    "cgu": {
+      "nom": "Conditions générales d'utilisation et de vente",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "url": "https://fameconnect.fr/cgu.html"
+    },
+    "charte": {
+      "nom": "Charte de la communauté",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "url": "https://fameconnect.fr/charte.html"
+    },
+    "contrat_partenaire": {
+      "nom": "Conditions professionnelles et contrat partenaire",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "url": "https://fameconnect.fr/conditions-pro.html"
+    },
+    "confidentialite": {
+      "nom": "Politique de confidentialité et de cookies",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "url": "https://fameconnect.fr/confidentialite.html"
+    }
+  }
+}
